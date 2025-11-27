@@ -32,6 +32,7 @@ public class soundEffects : MonoBehaviour
         {
             if (!audioSource.isPlaying)
             {
+                audioSource.volume = 1f;
                 audioSource.clip = footstepSound;
                 audioSource.loop = true;
                 audioSource.Play();
